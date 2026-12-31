@@ -1,6 +1,6 @@
-# Bottle normalization · V1.8
+# Bottle normalization · V1.9.1
 
-All five crop derivatives preserve original image proportions using a manual SVG silhouette mask, transparent background and uniform 120×300 coordinate system. Visible silhouettes fit y=12–288. These are reference images, not promised exact retail-label vintages. No Vivino or Dailyshot image content was copied. Individual derivative assets are distributed under their original source license; see source attribution inside each SVG and below.
+All nine crop derivatives preserve original image proportions using a manual SVG silhouette mask, transparent background and uniform 120×300 coordinate system. Visible silhouettes fit y=12–288. These are reference images, not promised exact retail-label vintages. No Vivino or Dailyshot image content was copied. Individual derivative assets are distributed under their original source license; see source attribution inside each SVG and below.
 
 - moet: 2014 촬영, NV 라벨 참고. Dominic Lockyer; [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); [original](https://commons.wikimedia.org/wiki/File:Mo%C3%ABt_%26_Chandon_Brut_Imp%C3%A9rial_bottle_(Fareham_Wine).jpg); edits: background removal, crop and scale only. Output `bottles/moet.svg`.
 - veuve: 2009 촬영, NV 과거 라벨 참고. Renzo Grosso; [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); [original](https://commons.wikimedia.org/wiki/File:Veuve_Clicquot_-_bottle.jpg); edits: background removal, crop and scale only. Output `bottles/veuve.svg`.
@@ -9,3 +9,8 @@ All five crop derivatives preserve original image proportions using a manual SVG
 - tignanello: 1996 빈티지 참고 (2022와 다름). Renzo Grosso; [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); [original](https://commons.wikimedia.org/wiki/File:Tignanello_-_bottle.jpg); edits: background removal, crop and scale only. Output `bottles/tignanello.svg`.
 
 Opus One 1997 original is a partial label image and is linked as a reference only; not used in lineup.
+
+- talbot: 1998 빈티지 참고 (2023과 다름). MPW57; [Public domain](https://creativecommons.org/publicdomain/mark/1.0/); [original](https://commons.wikimedia.org/wiki/File:Talbot_1998.jpg); edits: selected bottle silhouette clipped, transparent background, uniform scale only. Output `bottles/talbot.svg`.
+- valbuena: 1998 빈티지 참고, 중앙 병만 배경 제거. Tomas er; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); [original](https://commons.wikimedia.org/wiki/File:Ribera_del_Duero_trio_bottles.jpg); edits: selected bottle silhouette clipped, transparent background, uniform scale only. Output `bottles/valbuena.svg`.
+- cloudy: 2018 촬영, 왼쪽 Cloudy Bay 병만 발췌 (빈티지 판독 불가). Jonathan Harker; [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); [original](https://commons.wikimedia.org/wiki/File:NZ_Sauvignon_Blanc_wines.jpg); edits: selected bottle silhouette clipped, transparent background, uniform scale only. Output `bottles/cloudy.svg`.
+- sassicaia: 2007년 이전 라벨 참고, 왼쪽 병만 발췌 (빈티지 판독 불가). Lucarelli; [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); [original](https://commons.wikimedia.org/wiki/File:Sassicaia.jpg); edits: selected bottle silhouette clipped, transparent background, uniform scale only. Output `bottles/sassicaia.svg`.
